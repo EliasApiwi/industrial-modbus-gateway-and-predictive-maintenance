@@ -231,4 +231,4 @@ python scripts/generate_assets.py     # 3 × 300 dpi PNG, deterministic (seed 7)
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student. This is a simulation and teaching project, not a certified engineering tool.
+MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student.
