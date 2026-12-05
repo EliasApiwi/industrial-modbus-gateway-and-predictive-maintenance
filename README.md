@@ -228,3 +228,7 @@ python scripts/generate_assets.py     # 3 × 300 dpi PNG, deterministic (seed 7)
 - NEMA MG-1, *Motors and Generators* — 3 % phase-current unbalance limit.
 - Modbus Application Protocol Specification V1.1b3; Modbus Messaging on TCP/IP
   Implementation Guide V1.0b.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Author: Iliass Kjaja, electrical engineering and automation student. This is a simulation and teaching project, not a certified engineering tool.
