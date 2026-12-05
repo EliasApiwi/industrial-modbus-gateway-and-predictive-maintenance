@@ -1,3 +1,5 @@
+[![CI](https://github.com/iliasskjaja/industrial-modbus-gateway-and-predictive-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/iliasskjaja/industrial-modbus-gateway-and-predictive-maintenance/actions/workflows/ci.yml)
+
 # Industrial IIoT Modbus Gateway & Predictive Maintenance
 
 An industrial-grade retro-fit kit for condition monitoring of rotating machinery

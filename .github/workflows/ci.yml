@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build and run the ESP32 core logic host tests (g++)
+        run: make -C firmware_esp32 test
+      - name: Install dashboard dependencies
+        run: pip install numpy
+      - name: Byte-compile and import the dashboard modules
+        run: |
+          python -m compileall -q scada_dashboard scripts
+          PYTHONPATH=scada_dashboard python -c "import iso10816"
